@@ -807,11 +807,11 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <Donate />
         <About />
         <Programs />
         <RecipientStories />
         <Events />
-        <Donate />
         <Contact />
       </main>
       <Footer />
